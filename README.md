@@ -1,4 +1,4 @@
-# NetworkSINDy — minimal code and figures
+# NetworkSINDy
 
 - `figures/`: the six paper figures.
 - `network_sindy.py`: current inference algorithm, with nonnegative final fitting and no upper weight bound.
